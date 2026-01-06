@@ -1,0 +1,31 @@
+# Compiled objects
+*.o
+*.a
+
+# Executable
+minishell
+
+# Dependencies
+*.d
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+# Valgrind
+*.supp
+vgcore.*
+
+# Test files
+out
+test_*
+*.tmp
+
+# Debug files
+*.dSYM/
